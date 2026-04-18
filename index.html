@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Sunucu IP'ler</title>
+    <style>
+        body {
+            background-color: #1e1e1e;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 20px;
+            color: #4CAF50;
+        }
+
+        .ip-box {
+            background-color: #2c2c2c;
+            margin: 15px auto;
+            padding: 15px;
+            width: 300px;
+            border-radius: 10px;
+            transition: 0.2s;
+        }
+
+        .ip-box:hover {
+            background-color: #3a3a3a;
+        }
+
+        .ip {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 5px 10px;
+            border: none;
+            border-radius: 5px;
+            background-color: #4CAF50;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>MC Sunucu IP Listesi</h1>
+  şimdilik bukadar
+    <div class="ip-box">
+        <div class="ip">mert09123.aternos.me</div>
+        <button onclick="copyIP('mert09123.aternos.me')">Kopyala</button>
+    </div>
+
+    <div class="ip-box">
+        <div class="ip">lahmacunlar.aternos.me</div>
+        <button onclick="copyIP('lahmacunlar.aternos.me')">Kopyala</button>
+    </div>
+
+    <div class="ip-box">
+        <div class="ip">mistikevren-IohT.aternos.me</div>
+        <button onclick="copyIP('mistikevren-IohT.aternos.me')">Kopyala</button>
+    </div>
+
+    <script>
+        function copyIP(ip) {
+            navigator.clipboard.writeText(ip);
+            alert("IP kopyalandı: " + ip);
+        }
+    </script>
+
+</body>
+</html>
